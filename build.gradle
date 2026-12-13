@@ -19,9 +19,20 @@ repositories {
 }
 
 dependencies {
+
+    // JPA and Hibernate
     implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+
+    // REST API
     implementation 'org.springframework.boot:spring-boot-starter-webmvc'
+
+    // MySQL
     runtimeOnly 'com.mysql:mysql-connector-j'
+
+    // Redis
+    implementation 'org.springframework.boot:spring-boot-starter-data-redis'
+
+    // Testing
     testImplementation 'org.springframework.boot:spring-boot-starter-data-jpa-test'
     testImplementation 'org.springframework.boot:spring-boot-starter-webmvc-test'
     testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
